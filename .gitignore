@@ -1,0 +1,18 @@
+# ignore python bytecode files
+*.pyc
+*.egg-info
+__pycache__/
+.cache/
+
+# ignore rdb files
+*.rdb
+*.log
+
+# ignore ds_store files
+.DS_Store
+build/
+data/
+model_training/trained_models/
+model_training/nbest_output/
+model_training/nbest_output_denssm/
+model_training/nbest_output_ssm/

@@ -1,0 +1,247 @@
+2026-03-15 18:47:14,534: Using device: cuda:1
+2026-03-15 18:47:23,406: Initialized RNN decoding model
+2026-03-15 18:47:23,406: OptimizedModule(
+  (_orig_mod): GRUDecoder(
+    (day_layer_activation): Softsign()
+    (day_weights): ParameterList(
+        (0): Parameter containing: [torch.float32 of size 256x256]
+        (1): Parameter containing: [torch.float32 of size 256x256]
+        (2): Parameter containing: [torch.float32 of size 256x256]
+        (3): Parameter containing: [torch.float32 of size 256x256]
+        (4): Parameter containing: [torch.float32 of size 256x256]
+        (5): Parameter containing: [torch.float32 of size 256x256]
+        (6): Parameter containing: [torch.float32 of size 256x256]
+        (7): Parameter containing: [torch.float32 of size 256x256]
+        (8): Parameter containing: [torch.float32 of size 256x256]
+        (9): Parameter containing: [torch.float32 of size 256x256]
+        (10): Parameter containing: [torch.float32 of size 256x256]
+        (11): Parameter containing: [torch.float32 of size 256x256]
+        (12): Parameter containing: [torch.float32 of size 256x256]
+        (13): Parameter containing: [torch.float32 of size 256x256]
+        (14): Parameter containing: [torch.float32 of size 256x256]
+        (15): Parameter containing: [torch.float32 of size 256x256]
+        (16): Parameter containing: [torch.float32 of size 256x256]
+        (17): Parameter containing: [torch.float32 of size 256x256]
+        (18): Parameter containing: [torch.float32 of size 256x256]
+        (19): Parameter containing: [torch.float32 of size 256x256]
+        (20): Parameter containing: [torch.float32 of size 256x256]
+        (21): Parameter containing: [torch.float32 of size 256x256]
+        (22): Parameter containing: [torch.float32 of size 256x256]
+        (23): Parameter containing: [torch.float32 of size 256x256]
+        (24): Parameter containing: [torch.float32 of size 256x256]
+        (25): Parameter containing: [torch.float32 of size 256x256]
+        (26): Parameter containing: [torch.float32 of size 256x256]
+        (27): Parameter containing: [torch.float32 of size 256x256]
+        (28): Parameter containing: [torch.float32 of size 256x256]
+        (29): Parameter containing: [torch.float32 of size 256x256]
+        (30): Parameter containing: [torch.float32 of size 256x256]
+        (31): Parameter containing: [torch.float32 of size 256x256]
+        (32): Parameter containing: [torch.float32 of size 256x256]
+        (33): Parameter containing: [torch.float32 of size 256x256]
+        (34): Parameter containing: [torch.float32 of size 256x256]
+        (35): Parameter containing: [torch.float32 of size 256x256]
+        (36): Parameter containing: [torch.float32 of size 256x256]
+        (37): Parameter containing: [torch.float32 of size 256x256]
+        (38): Parameter containing: [torch.float32 of size 256x256]
+        (39): Parameter containing: [torch.float32 of size 256x256]
+        (40): Parameter containing: [torch.float32 of size 256x256]
+        (41): Parameter containing: [torch.float32 of size 256x256]
+        (42): Parameter containing: [torch.float32 of size 256x256]
+        (43): Parameter containing: [torch.float32 of size 256x256]
+        (44): Parameter containing: [torch.float32 of size 256x256]
+    )
+    (day_biases): ParameterList(
+        (0): Parameter containing: [torch.float32 of size 1x256]
+        (1): Parameter containing: [torch.float32 of size 1x256]
+        (2): Parameter containing: [torch.float32 of size 1x256]
+        (3): Parameter containing: [torch.float32 of size 1x256]
+        (4): Parameter containing: [torch.float32 of size 1x256]
+        (5): Parameter containing: [torch.float32 of size 1x256]
+        (6): Parameter containing: [torch.float32 of size 1x256]
+        (7): Parameter containing: [torch.float32 of size 1x256]
+        (8): Parameter containing: [torch.float32 of size 1x256]
+        (9): Parameter containing: [torch.float32 of size 1x256]
+        (10): Parameter containing: [torch.float32 of size 1x256]
+        (11): Parameter containing: [torch.float32 of size 1x256]
+        (12): Parameter containing: [torch.float32 of size 1x256]
+        (13): Parameter containing: [torch.float32 of size 1x256]
+        (14): Parameter containing: [torch.float32 of size 1x256]
+        (15): Parameter containing: [torch.float32 of size 1x256]
+        (16): Parameter containing: [torch.float32 of size 1x256]
+        (17): Parameter containing: [torch.float32 of size 1x256]
+        (18): Parameter containing: [torch.float32 of size 1x256]
+        (19): Parameter containing: [torch.float32 of size 1x256]
+        (20): Parameter containing: [torch.float32 of size 1x256]
+        (21): Parameter containing: [torch.float32 of size 1x256]
+        (22): Parameter containing: [torch.float32 of size 1x256]
+        (23): Parameter containing: [torch.float32 of size 1x256]
+        (24): Parameter containing: [torch.float32 of size 1x256]
+        (25): Parameter containing: [torch.float32 of size 1x256]
+        (26): Parameter containing: [torch.float32 of size 1x256]
+        (27): Parameter containing: [torch.float32 of size 1x256]
+        (28): Parameter containing: [torch.float32 of size 1x256]
+        (29): Parameter containing: [torch.float32 of size 1x256]
+        (30): Parameter containing: [torch.float32 of size 1x256]
+        (31): Parameter containing: [torch.float32 of size 1x256]
+        (32): Parameter containing: [torch.float32 of size 1x256]
+        (33): Parameter containing: [torch.float32 of size 1x256]
+        (34): Parameter containing: [torch.float32 of size 1x256]
+        (35): Parameter containing: [torch.float32 of size 1x256]
+        (36): Parameter containing: [torch.float32 of size 1x256]
+        (37): Parameter containing: [torch.float32 of size 1x256]
+        (38): Parameter containing: [torch.float32 of size 1x256]
+        (39): Parameter containing: [torch.float32 of size 1x256]
+        (40): Parameter containing: [torch.float32 of size 1x256]
+        (41): Parameter containing: [torch.float32 of size 1x256]
+        (42): Parameter containing: [torch.float32 of size 1x256]
+        (43): Parameter containing: [torch.float32 of size 1x256]
+        (44): Parameter containing: [torch.float32 of size 1x256]
+    )
+    (day_layer_dropout): Dropout(p=0.2, inplace=False)
+    (gru): GRU(3584, 768, num_layers=5, batch_first=True, dropout=0.4)
+    (out): Linear(in_features=768, out_features=41, bias=True)
+  )
+)
+2026-03-15 18:47:23,408: Model has 27,197,993 parameters
+2026-03-15 18:47:23,408: Model has 2,960,640 day-specific parameters | 10.89% of total parameters
+2026-03-15 18:47:24,658: Using only a subset of features: last_256
+2026-03-15 18:47:25,789: Successfully initialized datasets
+2026-03-15 18:47:30,595: Train batch 0: loss: 157.58 grad norm: 252.81 time: 3.345
+2026-03-15 18:47:30,596: Running test after training batch: 0
+W0315 18:47:31.935000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/1] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:47:33.239000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/1_1] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:47:34.330000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:47:34.649000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/1_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:47:37.067000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/2] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:47:37.905000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/2_1] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:47:38.964000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/2] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:47:39.258000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/2_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:47:41.432000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/3] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:47:42.294000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/3_1] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:47:43.665000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/3] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:47:43.958000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/3_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:47:45.573000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/4] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:47:46.377000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/4_1] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:47:47.259000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/4] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:47:47.529000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/4_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:47:51.765000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/5] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:47:52.577000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/5_1] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:47:53.570000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/5] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:47:53.854000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/5_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:47:59.387000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/6] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:48:00.209000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/6_1] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:48:01.216000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/6] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:48:01.501000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/6_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:48:03.365000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/7] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:48:04.408000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/7_1] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:48:05.437000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/7] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:48:05.722000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/7_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:48:07.077000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/8] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:48:07.870000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/8_1] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:48:08.749000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/8] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:48:09.038000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/8_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:48:13.130000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/9] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:48:13.900000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/9_1] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+/opt/conda/envs/b2txt25/lib/python3.10/site-packages/torch/_inductor/lowering.py:1988: UserWarning: Torchinductor does not support code generation for complex operators. Performance may be worse than eager.
+  warnings.warn(
+W0315 18:48:19.773000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/9] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:48:20.063000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/9_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:48:22.796000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/10] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:48:23.604000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/10_1] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:48:27.513000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/10] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:48:27.834000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/10_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:48:31.037000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/11] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:48:31.878000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/11_1] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:48:36.322000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/11] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:48:36.657000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/11_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:48:38.876000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/12] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:48:39.677000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/12_1] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:48:43.259000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/12] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:48:43.553000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/12_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:48:46.657000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/13] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:48:47.467000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/13_1] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:48:51.412000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/13] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:48:51.702000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/13_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:48:59.379000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/14] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:49:00.200000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/14_1] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:49:03.921000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/14] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:49:04.211000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/14_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:49:08.196000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/15] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:49:08.996000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/15_1] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:49:13.113000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/15] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:49:13.405000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/15_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:49:15.773000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/16] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:49:16.586000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/16_1] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:49:20.234000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/16] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:49:20.525000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/16_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:49:30.027000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/17] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:49:30.859000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/17_1] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:49:34.917000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/17] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:49:35.210000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/17_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:49:40.875000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/18] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:49:41.709000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/18_1] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:49:46.076000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/18] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:49:46.371000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/18_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+2026-03-15 18:49:51,364: Val batch 0: PER (avg): 0.9517 CTC Loss (avg): inf time: 140.769
+2026-03-15 18:49:51,365: t15.2023.08.13 val PER: 0.9501
+2026-03-15 18:49:51,365: t15.2023.08.18 val PER: 0.9447
+2026-03-15 18:49:51,365: t15.2023.08.20 val PER: 0.9547
+2026-03-15 18:49:51,365: t15.2023.08.25 val PER: 0.9428
+2026-03-15 18:49:51,365: t15.2023.08.27 val PER: 0.9469
+2026-03-15 18:49:51,365: t15.2023.09.01 val PER: 0.9489
+2026-03-15 18:49:51,365: t15.2023.09.03 val PER: 0.9466
+2026-03-15 18:49:51,365: t15.2023.09.24 val PER: 0.9417
+2026-03-15 18:49:51,365: t15.2023.09.29 val PER: 0.9560
+2026-03-15 18:49:51,366: t15.2023.10.01 val PER: 0.9544
+2026-03-15 18:49:51,366: t15.2023.10.06 val PER: 0.9462
+2026-03-15 18:49:51,366: t15.2023.10.08 val PER: 0.9594
+2026-03-15 18:49:51,366: t15.2023.10.13 val PER: 0.9527
+2026-03-15 18:49:51,366: t15.2023.10.15 val PER: 0.9532
+2026-03-15 18:49:51,366: t15.2023.10.20 val PER: 0.9430
+2026-03-15 18:49:51,366: t15.2023.10.22 val PER: 0.9532
+2026-03-15 18:49:51,366: t15.2023.11.03 val PER: 0.9545
+2026-03-15 18:49:51,366: t15.2023.11.04 val PER: 0.9420
+2026-03-15 18:49:51,366: t15.2023.11.17 val PER: 0.9533
+2026-03-15 18:49:51,366: t15.2023.11.19 val PER: 0.9521
+2026-03-15 18:49:51,366: t15.2023.11.26 val PER: 0.9478
+2026-03-15 18:49:51,366: t15.2023.12.03 val PER: 0.9496
+2026-03-15 18:49:51,367: t15.2023.12.08 val PER: 0.9534
+2026-03-15 18:49:51,367: t15.2023.12.10 val PER: 0.9527
+2026-03-15 18:49:51,367: t15.2023.12.17 val PER: 0.9543
+2026-03-15 18:49:51,367: t15.2023.12.29 val PER: 0.9472
+2026-03-15 18:49:51,367: t15.2024.02.25 val PER: 0.9565
+2026-03-15 18:49:51,367: t15.2024.03.08 val PER: 0.9531
+2026-03-15 18:49:51,367: t15.2024.03.15 val PER: 0.9537
+2026-03-15 18:49:51,367: t15.2024.03.17 val PER: 0.9519
+2026-03-15 18:49:51,367: t15.2024.05.10 val PER: 0.9554
+2026-03-15 18:49:51,367: t15.2024.06.14 val PER: 0.9479
+2026-03-15 18:49:51,367: t15.2024.07.19 val PER: 0.9539
+2026-03-15 18:49:51,367: t15.2024.07.21 val PER: 0.9545
+2026-03-15 18:49:51,368: t15.2024.07.28 val PER: 0.9537
+2026-03-15 18:49:51,368: t15.2025.01.10 val PER: 0.9532
+2026-03-15 18:49:51,368: t15.2025.01.12 val PER: 0.9523
+2026-03-15 18:49:51,368: t15.2025.03.14 val PER: 0.9497
+2026-03-15 18:49:51,368: t15.2025.03.16 val PER: 0.9542
+2026-03-15 18:49:51,368: t15.2025.03.30 val PER: 0.9540
+2026-03-15 18:49:51,368: t15.2025.04.13 val PER: 0.9515
+2026-03-15 18:49:51,368: New best test PER inf --> 0.9517
+2026-03-15 18:49:51,368: Checkpointing model
+2026-03-15 18:49:51,704: Saved model to checkpoint: trained_models/baseline_rnn_test_fixh0/checkpoint/best_checkpoint
+W0315 18:49:52.097000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/19] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:49:52.992000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [0/19_1] _maybe_guard_rel() was called on non-relation expression Eq(8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816, 0) | (8*(s77 - 1)*(4352*(((s27 - 14)//4)) + 4352) + 34816*(((s27 - 14)//4)) + 34816 <= 34816*s77*((((s27 - 14)//4)) + 1))
+W0315 18:49:56.571000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/19] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0315 18:49:56.878000 5460 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/19_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+Traceback (most recent call last):
+  File "/workspace/nejm-brain-to-text-main/model_training/train_model.py", line 14, in <module>
+    metrics = trainer.train()
+  File "/workspace/nejm-brain-to-text-main/model_training/rnn_trainer.py", line 573, in train
+    grad_norm = torch.nn.utils.clip_grad_norm_(self.model.parameters(), 
+  File "/opt/conda/envs/b2txt25/lib/python3.10/site-packages/torch/nn/utils/clip_grad.py", line 43, in _no_grad_wrapper
+    return func(*args, **kwargs)
+  File "/opt/conda/envs/b2txt25/lib/python3.10/site-packages/torch/nn/utils/clip_grad.py", line 231, in clip_grad_norm_
+    total_norm = _get_total_norm(grads, norm_type, error_if_nonfinite, foreach)
+  File "/opt/conda/envs/b2txt25/lib/python3.10/site-packages/torch/nn/utils/clip_grad.py", line 43, in _no_grad_wrapper
+    return func(*args, **kwargs)
+  File "/opt/conda/envs/b2txt25/lib/python3.10/site-packages/torch/nn/utils/clip_grad.py", line 111, in _get_total_norm
+    raise RuntimeError(
+RuntimeError: The total norm of order 2.0 for gradients from `parameters` is non-finite, so it cannot be clipped. To disable this error and scale the gradients by the non-finite norm anyway, set `error_if_nonfinite=False`
